@@ -1,0 +1,1 @@
+# cc-screenshot-mcp
